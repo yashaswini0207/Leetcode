@@ -13,6 +13,7 @@
 |  |
 | ------- |
 | [0139-word-break](https://github.com/yashaswini0207/Leetcode/tree/master/0139-word-break) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/yashaswini0207/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/yashaswini0207/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Dynamic Programming
 |  |
@@ -35,6 +36,7 @@
 |  |
 | ------- |
 | [0139-word-break](https://github.com/yashaswini0207/Leetcode/tree/master/0139-word-break) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/yashaswini0207/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Trie
 |  |
 | ------- |
@@ -47,4 +49,8 @@
 |  |
 | ------- |
 | [0139-word-break](https://github.com/yashaswini0207/Leetcode/tree/master/0139-word-break) |
+## Two Pointers
+|  |
+| ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/yashaswini0207/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 <!---LeetCode Topics End-->
