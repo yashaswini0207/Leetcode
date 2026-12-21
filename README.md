@@ -20,6 +20,7 @@
 |  |
 | ------- |
 | [0139-word-break](https://github.com/yashaswini0207/Leetcode/tree/master/0139-word-break) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/yashaswini0207/Leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/yashaswini0207/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 ## Prefix Sum
 |  |
@@ -38,6 +39,7 @@
 | ------- |
 | [0139-word-break](https://github.com/yashaswini0207/Leetcode/tree/master/0139-word-break) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/yashaswini0207/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/yashaswini0207/Leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 ## Trie
 |  |
 | ------- |
