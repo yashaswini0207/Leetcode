@@ -34,12 +34,14 @@
 |  |
 | ------- |
 | [0139-word-break](https://github.com/yashaswini0207/Leetcode/tree/master/0139-word-break) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/yashaswini0207/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## String
 |  |
 | ------- |
 | [0139-word-break](https://github.com/yashaswini0207/Leetcode/tree/master/0139-word-break) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/yashaswini0207/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/yashaswini0207/Leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/yashaswini0207/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Trie
 |  |
 | ------- |
@@ -64,4 +66,16 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/yashaswini0207/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
+## Greedy
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/yashaswini0207/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Sorting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/yashaswini0207/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Counting
+|  |
+| ------- |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/yashaswini0207/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 <!---LeetCode Topics End-->
