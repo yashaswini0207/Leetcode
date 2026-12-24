@@ -81,4 +81,12 @@
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/yashaswini0207/Leetcode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## Math
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/yashaswini0207/Leetcode/tree/master/0319-bulb-switcher) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/yashaswini0207/Leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
