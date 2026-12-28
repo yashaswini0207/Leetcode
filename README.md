@@ -17,6 +17,7 @@
 | [2104-sum-of-subarray-ranges](https://github.com/yashaswini0207/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/yashaswini0207/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3842-toggle-light-bulbs](https://github.com/yashaswini0207/Leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/yashaswini0207/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -28,6 +29,7 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/yashaswini0207/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/yashaswini0207/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Li Chao Tree
 |  |
 | ------- |
