@@ -16,6 +16,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/yashaswini0207/Leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/yashaswini0207/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/yashaswini0207/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/yashaswini0207/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3842-toggle-light-bulbs](https://github.com/yashaswini0207/Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3964-minimum-lights-to-illuminate-a-road](https://github.com/yashaswini0207/Leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Dynamic Programming
@@ -25,6 +26,7 @@
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/yashaswini0207/Leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/yashaswini0207/Leetcode/tree/master/2262-total-appeal-of-a-string) |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/yashaswini0207/Leetcode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/yashaswini0207/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -101,6 +103,7 @@
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/yashaswini0207/Leetcode/tree/master/0672-bulb-switcher-ii) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/yashaswini0207/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -114,4 +117,16 @@
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/yashaswini0207/Leetcode/tree/master/3842-toggle-light-bulbs) |
 | [3894-traffic-signal-color](https://github.com/yashaswini0207/Leetcode/tree/master/3894-traffic-signal-color) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/yashaswini0207/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/yashaswini0207/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/yashaswini0207/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
